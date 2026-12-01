@@ -1,0 +1,211 @@
+/* ---------- Component styles (uncomment each one as you create the file) ---------- */
+@import url("./components/header/header.css");
+@import url("./components/hero/hero.css");
+ @import url("./components/about/about.css");
+/* @import url("./components/Services/Services.css");
+@import url("./components/Projects/Projects.css");
+@import url("./components/Testimonials/Testimonial.css");
+@import url("./components/Contact/Contact.css");
+@import url("./components/Footer/Footer.css"); */ 
+
+/* ---------- Brand colors and fonts (change here, it updates everywhere) ---------- */
+:root {
+  --orange: #ff7a00;
+  --orange-light: #ffa24d;
+  --orange-dark: #cc6200;
+  --dark: #0f1116;
+  --navy: #14213d;
+  --light: #f5f6f8;
+  --text: #222222;
+  --muted: #666666;
+
+  --font-body: "Poppins", Arial, Helvetica, sans-serif;
+  --font-heading: "Playfair Display", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+/* ---------- Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: white;
+  color: var(--text);
+  line-height: 1.6;
+  overflow-x: hidden; /* stops sideways scrolling on phones */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+/* Font Awesome icons keep their own font and never get stretched */
+i[class*="fa-"] {
+  line-height: 1;
+}
+
+::selection {
+  background: var(--orange);
+  color: white;
+}
+
+/* keyboard users see where they are */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 3px;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  scroll-margin-top: 80px; /* stops the fixed header covering section titles */
+}
+
+/* ---------- Shared section titles ---------- */
+.section-script {
+  font-family: var(--font-script);
+  font-size: 36px;
+  color: var(--orange);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.section-title span {
+  color: var(--orange);
+}
+
+.section-subtitle {
+  text-align: center;
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 40px;
+}
+
+/* ---------- Shared button (reuse in other sections) ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 28px;
+  background: var(--orange);
+  color: white;
+  font-weight: 600;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: var(--orange-dark);
+}
+
+/* ---------- Header ---------- */
+/* Sits on top of the hero image. It turns solid dark once the page scrolls
+   (the "scrolled" class is added by script.js). */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(rgba(10, 12, 16, 0.85), rgba(10, 12, 16, 0));
+  transition: background 0.3s;
+}
+
+header.scrolled {
+  background: rgba(10, 12, 16, 0.95);
+}
+
+/* ---------- Floating buttons ---------- */
+.whatsapp-float,
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  z-index: 1000;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  color: white;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s;
+}
+
+.whatsapp-float {
+  bottom: 20px;
+  background: #25d366;
+  font-size: 30px;
+}
+
+.back-to-top {
+  bottom: 90px; /* sits above the WhatsApp button */
+  background: var(--orange);
+  border: none;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.back-to-top.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.whatsapp-float:hover,
+.back-to-top:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- Respect people who turn animations off ---------- */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

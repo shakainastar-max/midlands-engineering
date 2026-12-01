@@ -1,0 +1,369 @@
+#about {
+  /* colors from the design */
+  --about-orange: #ff6a00;
+  --about-orange-dark: #e65f00;
+  --about-navy: #0b1530;
+  --about-text: #14203b;
+
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  position: relative;
+  padding: 120px 0 80px; /* top space leaves room for the divider */
+  background: #f4f4f7;
+  overflow: hidden;
+}
+
+/* ---------- Divider between hero and about (full width) ---------- */
+.about-divider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.about-divider::before,
+.about-divider::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+/* orange edge */
+.about-divider::before {
+  background: var(--about-orange);
+  clip-path: polygon(0 0, 100% 0, 100% 40%, 0 100%);
+}
+
+/* dark layer, same colour as the hero strip */
+.about-divider::after {
+  background: #0a0c10;
+  clip-path: polygon(0 0, 100% 0, 100% calc(40% - 8px), 0 calc(100% - 8px));
+}
+
+/* ---------- The card: this is what gives the side spacing ---------- */
+.about-inner {
+  position: relative;
+  width: 90%;
+  max-width: 1280px;
+  min-height: 640px;
+  margin: 0 auto;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #ffffff 0%, #f1f1f4 100%);
+  box-shadow: 0 20px 50px rgba(11, 21, 48, 0.15);
+}
+
+/* ---------- Photo, cut with a diagonal edge ---------- */
+.about-photo {
+  position: absolute;
+  inset: 0;
+  background: url("../../images/about/about.png") center / cover no-repeat;
+  clip-path: polygon(0 0, 53% 0, 60% 100%, 0 100%);
+}
+
+/* ---------- Gear badge ---------- */
+.about-badge {
+  position: absolute;
+  left: 28px;
+  bottom: 40px;
+  width: 190px;
+  height: 190px;
+  z-index: 3;
+}
+
+.about-badge > i {
+  font-size: 190px;
+  line-height: 1;
+  color: var(--about-orange);
+}
+
+.about-badge-inner {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 122px;
+  height: 122px;
+  border-radius: 50%;
+  background: var(--about-navy);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.about-badge-inner strong {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.about-badge-inner span {
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* ---------- Dark curve at the bottom left ---------- */
+.about-wave {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 56%;
+  height: 80px;
+  background: var(--about-navy);
+  border-top: 5px solid var(--about-orange);
+  border-top-right-radius: 100% 100%;
+  z-index: 2;
+}
+
+/* ---------- Light grey gear in the top right ---------- */
+.about-watermark {
+  position: absolute;
+  top: -70px;
+  right: -90px;
+  font-size: 420px;
+  color: rgba(0, 0, 0, 0.045);
+  pointer-events: none;
+}
+
+/* ---------- Content on the right ---------- */
+#about .about-wrap {
+  position: relative;
+  z-index: 4;
+  max-width: none;
+  padding: 60px 40px 60px 0;
+}
+
+.about-content {
+  width: 42%;
+  margin-left: auto;
+}
+
+.about-label {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 700;
+  color: var(--about-orange);
+  margin-bottom: 6px;
+}
+
+.about-label::before {
+  content: "";
+  width: 90px;
+  height: 3px;
+  background: var(--about-orange);
+}
+
+.about-title {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: clamp(30px, 3.6vw, 52px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -1px;
+  color: var(--about-navy);
+  margin-bottom: 26px;
+}
+
+.about-title span {
+  position: relative;
+  display: inline-block;
+  font-size: 1.15em;
+  font-style: italic;
+  color: var(--about-orange);
+}
+
+/* orange swoosh under "rely on" */
+.about-title span::after {
+  content: "";
+  position: absolute;
+  left: 8%;
+  bottom: -6px;
+  width: 95%;
+  height: 12px;
+  border-top: 3px solid var(--about-orange);
+  border-radius: 50%;
+}
+
+.about-text {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--about-text);
+  margin-bottom: 22px;
+}
+
+/* ---------- Checklist ---------- */
+.about-list {
+  margin-bottom: 26px;
+}
+
+.about-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 7px 0;
+  font-size: 17px;
+  font-weight: 500;
+  color: var(--about-text);
+}
+
+.about-list i {
+  font-size: 30px;
+  color: var(--about-orange);
+}
+
+/* ---------- Stats ---------- */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-bottom: 30px;
+}
+
+.stat {
+  text-align: center;
+  padding: 0 10px;
+}
+
+.stat + .stat {
+  border-left: 2px solid var(--about-orange);
+}
+
+.stat i {
+  font-size: 30px;
+  color: var(--about-orange);
+  margin-bottom: 4px;
+}
+
+.stat strong {
+  display: block;
+  font-size: 38px;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--about-navy);
+}
+
+.stat span {
+  font-size: 15px;
+  color: var(--about-text);
+}
+
+/* ---------- Button ---------- */
+#about .about-btn {
+  width: 100%;
+  max-width: 400px;
+  justify-content: center;
+  padding: 18px 28px;
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  background: var(--about-orange);
+  box-shadow: 0 8px 18px rgba(255, 106, 0, 0.3);
+}
+
+#about .about-btn:hover {
+  background: var(--about-orange-dark);
+}
+
+.about-btn i {
+  transition: transform 0.3s;
+}
+
+.about-btn:hover i {
+  transform: translateX(6px);
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 1100px) {
+  .about-content {
+    width: 46%;
+  }
+
+  .about-list li,
+  .about-text {
+    font-size: 16px;
+  }
+
+  .stat strong {
+    font-size: 30px;
+  }
+}
+
+/* ---------- Mobile: photo on top, text below ---------- */
+@media (max-width: 900px) {
+  #about {
+    padding: 80px 0 50px;
+  }
+
+  .about-divider {
+    height: 50px;
+  }
+
+  .about-inner {
+    width: 92%;
+    min-height: 0;
+    border-radius: 14px;
+  }
+
+  .about-photo {
+    position: relative;
+    inset: auto;
+    height: 360px;
+    clip-path: none;
+  }
+
+  .about-badge {
+    left: 16px;
+    bottom: 20px;
+    transform: scale(0.75);
+    transform-origin: left bottom;
+  }
+
+  .about-wave,
+  .about-watermark {
+    display: none;
+  }
+
+  #about .about-wrap {
+    padding: 40px 20px 50px;
+  }
+
+  .about-content {
+    width: 100%;
+  }
+
+  #about .about-btn {
+    max-width: none;
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-label {
+    font-size: 21px;
+  }
+
+  .about-label::before {
+    width: 50px;
+  }
+
+  .stat i {
+    font-size: 24px;
+  }
+
+  .stat strong {
+    font-size: 26px;
+  }
+
+  .stat span {
+    font-size: 13px;
+  }
+}
