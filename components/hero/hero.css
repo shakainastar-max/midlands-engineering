@@ -158,7 +158,7 @@
 .services-track {
   display: flex;
   width: max-content;
-  animation: scroll-left 30s linear infinite;
+  animation: scroll-left 45s linear infinite;
 }
 
 /* stops while the mouse is over the strip, continues when it leaves */
@@ -283,7 +283,7 @@
   }
 
   .services-track {
-    animation-duration: 24s;
+    animation-duration: 36s;
   }
 }
 

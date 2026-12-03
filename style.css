@@ -1,12 +1,17 @@
-/* ---------- Component styles (uncomment each one as you create the file) ---------- */
+/* ---------- Component styles ---------- */
 @import url("./components/header/header.css");
 @import url("./components/hero/hero.css");
- @import url("./components/about/about.css");
-/* @import url("./components/Services/Services.css");
-@import url("./components/Projects/Projects.css");
-@import url("./components/Testimonials/Testimonial.css");
-@import url("./components/Contact/Contact.css");
-@import url("./components/Footer/Footer.css"); */ 
+@import url("./components/about/about.css");
+@import url("./components/services/service.css");
+@import url("./components/why/why.css");
+@import url("./components/how/how.css");
+@import url("./utils/reveal/reveal.css");
+
+/* Not built yet: uncomment each one when you create the file
+@import url("./components/testimonial/testimonial.css");
+@import url("./components/contact/contact.css");
+@import url("./components/footer/footer.css");
+*/
 
 /* ---------- Brand colors and fonts (change here, it updates everywhere) ---------- */
 :root {
@@ -143,7 +148,7 @@ section {
 
 /* ---------- Header ---------- */
 /* Sits on top of the hero image. It turns solid dark once the page scrolls
-   (the "scrolled" class is added by script.js). */
+   (the "scrolled" class is added by header.js). */
 header {
   position: fixed;
   top: 0;

@@ -1,13 +1,20 @@
 import { initHeader } from "./components/header/header.js";
-import { initAbout } from "./components/About/about.js";
+import { initHero } from "./components/hero/hero.js";
+import { initAbout } from "./components/about/about.js";
+import { initServices } from "./components/services/service.js";
+import { initWhy } from "./components/why/why.js";
+import { initHow } from "./components/how/how.js";
 
 async function loadComponent(id, file) {
   const target = document.getElementById(id);
-  if (!target) return;
+  if (!target) {
+    console.error('No <section id="' + id + '"> found in index.html');
+    return;
+  }
 
   try {
     const res = await fetch(file);
-    if (!res.ok) throw new Error(res.status);
+    if (!res.ok) throw new Error("HTTP " + res.status);
     target.innerHTML = await res.text();
   } catch (err) {
     console.error("Could not load " + file, err);
@@ -15,17 +22,21 @@ async function loadComponent(id, file) {
 }
 
 async function init() {
-  // 1. load all the HTML first
   await Promise.all([
     loadComponent("header", "components/header/header.html"),
     loadComponent("hero", "components/hero/hero.html"),
-    loadComponent("about", "components/About/about.html"),
-    // add one line per component as you build it
+    loadComponent("about", "components/about/about.html"),
+    loadComponent("services", "components/services/service.html"),
+    loadComponent("why", "components/why/why.html"),
+    loadComponent("how", "components/how/how.html"),
   ]);
 
-  // 2. then start each component's own JavaScript
   initHeader();
+  initHero();
   initAbout();
+  initServices();
+  initWhy();
+  initHow();
 }
 
 init();
