@@ -4,6 +4,11 @@ import { initAbout } from "./components/about/about.js";
 import { initServices } from "./components/services/service.js";
 import { initWhy } from "./components/why/why.js";
 import { initHow } from "./components/how/how.js";
+import { initContact } from "./components/contact/contact.js";          // top, with the other imports
+
+    loadComponent("contact", "components/contact/contact.html"),         // inside Promise.all([...])
+
+  initContact();                                                         // after initHow();
 
 async function loadComponent(id, file) {
   const target = document.getElementById(id);
