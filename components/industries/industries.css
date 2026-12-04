@@ -1,0 +1,135 @@
+
+.industries-section {
+  padding: 100px 0;
+  background: #f7f8fa;
+}
+
+.industries-section .container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Heading */
+.industries-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 55px;
+}
+
+.section-script {
+  color: #ff6a00;
+  font-family: "Great Vibes", cursive;
+  font-size: 28px;
+}
+
+.industries-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  color: #0b1530;
+  margin: 10px 0 15px;
+}
+
+.industries-heading h2 span {
+  color: #ff6a00;
+}
+
+.industries-heading p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Industry cards */
+.industries-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.industry-card {
+  position: relative;
+  background: #fff;
+  padding: 35px 25px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eee;
+  transition: 0.35s ease;
+}
+
+.industry-card:hover {
+  transform: translateY(-10px);
+  border-color: #ff6a00;
+  box-shadow: 0 15px 35px rgba(11, 21, 48, 0.1);
+}
+
+.industry-icon {
+  width: 65px;
+  height: 65px;
+  background: rgba(255, 106, 0, 0.1);
+  color: #ff6a00;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  font-size: 27px;
+  margin-bottom: 25px;
+  transition: 0.35s ease;
+}
+
+.industry-card:hover .industry-icon {
+  background: #ff6a00;
+  color: #fff;
+}
+
+.industry-card h3 {
+  color: #0b1530;
+  font-size: 21px;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.industry-card p {
+  color: #707070;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.industry-number {
+  display: block;
+  color: #ff6a00;
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 25px;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .industries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .industries-heading h2 {
+    font-size: 36px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .industries-section {
+    padding: 70px 0;
+  }
+
+  .industries-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .industries-heading h2 {
+    font-size: 30px;
+  }
+
+  .industry-card {
+    padding: 28px 22px;
+  }
+}
