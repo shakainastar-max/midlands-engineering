@@ -6,6 +6,8 @@ import { initWhy } from "./components/why/why.js";
 import { initHow } from "./components/how/how.js";
 import { initContact } from "./components/contact/contact.js";
 import { initFooter } from "./components/footer/footer.js";
+import { initFAQ } from "./components/faq/faq.js";
+
 
 (loadComponent("contact", "components/contact/contact.html"), // inside Promise.all([...])
   initContact()); // after initHow();
@@ -36,6 +38,7 @@ async function init() {
     loadComponent("how", "components/how/how.html"),
     loadComponent("contact", "components/contact/contact.html"),
     loadComponent("footer", "components/footer/footer.html"),
+    loadComponent("faq", "components/faq/faq.html"),
   ]);
 
   initHeader();
@@ -46,6 +49,7 @@ async function init() {
   initHow();
   initContact();
   initFooter();
+  initFAQ();
 }
 
 init();
