@@ -1,0 +1,363 @@
+#footer {
+  --f-orange: #ff6a00;
+  --f-orange-dark: #e65f00;
+  --f-navy: #0b1530;
+
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  position: relative;
+  background: #f4f4f7; /* matches the contact section above */
+
+}
+
+/* ---------- Call to action banner ---------- */
+.footer-cta-wrap {
+  position: relative;
+  z-index: 3;
+  margin-bottom: -75px; /* pulls the dark footer up under the banner */
+}
+
+.footer-cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 40px 48px;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(120deg, var(--f-orange) 0%, #ff8a2b 100%);
+  border-radius: 16px;
+  box-shadow: 0 22px 44px rgba(255, 106, 0, 0.35);
+}
+
+.footer-cta-gear {
+  position: absolute;
+  right: 22%;
+  top: -60px;
+  font-size: 220px;
+  color: rgba(255, 255, 255, 0.12);
+  pointer-events: none;
+  animation: footer-spin 40s linear infinite;
+}
+
+.footer-cta-text,
+.footer-cta-actions {
+  position: relative;
+}
+
+.footer-cta h3 {
+  margin-bottom: 4px;
+  font-size: clamp(22px, 2.6vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.footer-cta p {
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+.footer-cta-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 14px;
+}
+
+.fcta-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px 28px;
+  font-size: 16px;
+  font-weight: 700;
+  white-space: nowrap;
+  border-radius: 50px;
+  transition: transform 0.3s, background 0.3s, color 0.3s;
+}
+
+.fcta-dark {
+  color: white;
+  background: var(--f-navy);
+}
+
+.fcta-dark:hover {
+  background: black;
+  transform: translateY(-3px);
+}
+
+.fcta-dark i {
+  transition: transform 0.3s;
+}
+
+.fcta-dark:hover i {
+  transform: translateX(5px);
+}
+
+.fcta-light {
+  color: var(--f-navy);
+  background: white;
+}
+
+.fcta-light:hover {
+  transform: translateY(-3px);
+}
+
+/* ---------- Dark body ---------- */
+.footer-body {
+  position: relative;
+  padding: 150px 0 0;
+  overflow: hidden;
+  color: #b8c0d4;
+  background:
+    radial-gradient(circle at 85% 10%, rgba(255, 106, 0, 0.1), transparent 40%),
+    linear-gradient(170deg, var(--f-navy) 0%, #060b1a 100%);
+  border-top: 5px solid var(--f-orange);
+}
+
+.footer-watermark {
+  position: absolute;
+  left: -120px;
+  bottom: -140px;
+  font-size: 460px;
+  color: rgba(255, 255, 255, 0.025);
+  pointer-events: none;
+  animation: footer-spin 120s linear infinite;
+}
+
+.footer-body .container {
+  position: relative;
+  z-index: 2;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+  gap: 48px;
+  padding-bottom: 56px;
+}
+
+/* ---------- Brand ---------- */
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.footer-logo i {
+  font-size: 40px;
+  color: var(--f-orange);
+  transition: transform 0.6s;
+}
+
+.footer-logo:hover i {
+  transform: rotate(180deg);
+}
+
+.footer-logo span {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 1px;
+}
+
+.footer-logo small {
+  display: block;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: var(--f-orange);
+}
+
+.footer-brand p {
+  max-width: 340px;
+  margin-bottom: 24px;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.footer-social {
+  display: flex;
+  gap: 12px;
+}
+
+.footer-social a {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: white;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  transition: background 0.3s, border-color 0.3s, transform 0.3s;
+}
+
+.footer-social a:hover {
+  background: var(--f-orange);
+  border-color: var(--f-orange);
+  transform: translateY(-5px);
+}
+
+/* ---------- Columns ---------- */
+.footer-col h4 {
+  position: relative;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  font-size: 19px;
+  font-weight: 700;
+  color: white;
+}
+
+/* short orange bar under each heading */
+.footer-col h4::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 44px;
+  height: 3px;
+  background: var(--f-orange);
+  border-radius: 3px;
+}
+
+.footer-col li {
+  margin-bottom: 13px;
+}
+
+.footer-col li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 15px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer-col li a i {
+  font-size: 11px;
+  color: var(--f-orange);
+}
+
+.footer-col li a:hover {
+  color: white;
+  transform: translateX(6px);
+}
+
+/* ---------- Contact column ---------- */
+.footer-contact li {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 18px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.footer-contact li > i {
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: var(--f-orange);
+  background: rgba(255, 106, 0, 0.13);
+  border-radius: 50%;
+}
+
+.footer-contact li a {
+  gap: 0;
+}
+
+.footer-contact li a:hover {
+  transform: none;
+}
+
+/* ---------- Bottom bar ---------- */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 0;
+  font-size: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-style: italic;
+  color: var(--f-orange);
+}
+
+/* ---------- Animation ---------- */
+@keyframes footer-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 992px) {
+  .footer-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 32px;
+  }
+
+  .footer-cta-gear {
+    right: -40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 44px 36px;
+  }
+
+  .footer-body {
+    padding-top: 190px;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 600px) {
+  .footer-cta {
+    padding: 30px 22px;
+  }
+
+  .footer-cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .fcta-btn {
+    justify-content: center;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-body {
+    padding-top: 210px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* people who turn animations off see a still footer */
+@media (prefers-reduced-motion: reduce) {
+  .footer-cta-gear,
+  .footer-watermark {
+    animation: none;
+  }
+}

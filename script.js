@@ -4,11 +4,11 @@ import { initAbout } from "./components/about/about.js";
 import { initServices } from "./components/services/service.js";
 import { initWhy } from "./components/why/why.js";
 import { initHow } from "./components/how/how.js";
-import { initContact } from "./components/contact/contact.js";          // top, with the other imports
+import { initContact } from "./components/contact/contact.js";
+import { initFooter } from "./components/footer/footer.js";
 
-    loadComponent("contact", "components/contact/contact.html"),         // inside Promise.all([...])
-
-  initContact();                                                         // after initHow();
+(loadComponent("contact", "components/contact/contact.html"), // inside Promise.all([...])
+  initContact()); // after initHow();
 
 async function loadComponent(id, file) {
   const target = document.getElementById(id);
@@ -34,6 +34,8 @@ async function init() {
     loadComponent("services", "components/services/service.html"),
     loadComponent("why", "components/why/why.html"),
     loadComponent("how", "components/how/how.html"),
+    loadComponent("contact", "components/contact/contact.html"),
+    loadComponent("footer", "components/footer/footer.html"),
   ]);
 
   initHeader();
@@ -42,6 +44,8 @@ async function init() {
   initServices();
   initWhy();
   initHow();
+  initContact();
+  initFooter();
 }
 
 init();
