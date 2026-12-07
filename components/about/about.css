@@ -59,7 +59,7 @@
 .about-photo {
   position: absolute;
   inset: 0;
-  background: url("../../images/about/about.png") center / cover no-repeat;
+  background: url("../../images/about/about2.png") center / cover no-repeat;
   clip-path: polygon(0 0, 53% 0, 60% 100%, 0 100%);
 }
 

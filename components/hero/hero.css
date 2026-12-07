@@ -1,6 +1,6 @@
 #hero {
   position: relative;
-  background: url("../../images/hero/hero.png") center / cover no-repeat;
+  background: url("../../images/hero/hero2.png") center / cover no-repeat;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
