@@ -1,0 +1,300 @@
+#testimonial {
+  --t-orange: #ff6a00;
+  --t-orange-dark: #e65f00;
+  --t-navy: #0b1530;
+
+  font-family: "Poppins", Arial, Helvetica, sans-serif;
+  padding: 100px 0;
+  background: white;
+}
+
+/* ---------- Heading ---------- */
+.t-head {
+  max-width: 700px;
+  margin: 0 auto 52px;
+  text-align: center;
+}
+
+.t-label {
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--t-orange);
+}
+
+.t-title {
+  margin-bottom: 14px;
+  font-size: clamp(30px, 4.2vw, 50px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -1px;
+  color: var(--t-navy);
+}
+
+.t-title span {
+  color: var(--t-orange);
+  font-style: italic;
+}
+
+.t-sub {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #5b6478;
+}
+
+/* ---------- Slider ---------- */
+.t-slider {
+  margin-bottom: 56px;
+}
+
+.t-slider[hidden] {
+  display: none;
+}
+
+.t-viewport {
+  overflow: hidden;
+  padding: 14px 4px 24px; /* room for the card shadows */
+}
+
+.t-track {
+  display: flex;
+  gap: 24px;
+  transition: transform 0.6s ease;
+}
+
+.t-card {
+  position: relative;
+  flex: 0 0 calc((100% - 48px) / 3);
+  display: flex;
+  flex-direction: column;
+  padding: 36px 30px 30px;
+  background: #f8f9fb;
+  border: 1px solid #e3e5ec;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(11, 21, 48, 0.06);
+  transition: transform 0.35s, box-shadow 0.35s, border-color 0.35s;
+}
+
+.t-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(255, 106, 0, 0.45);
+  box-shadow: 0 16px 32px rgba(11, 21, 48, 0.12);
+}
+
+.t-quote-icon {
+  margin-bottom: 18px;
+  font-size: 30px;
+  color: var(--t-orange);
+}
+
+.t-text {
+  flex: 1;
+  margin-bottom: 24px;
+  font-size: 16px;
+  line-height: 1.75;
+  color: #2b3550;
+}
+
+.t-person {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid #e3e5ec;
+}
+
+.t-avatar {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: white;
+  background: var(--t-orange);
+  border-radius: 50%;
+}
+
+.t-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--t-navy);
+}
+
+.t-detail {
+  font-size: 14px;
+  color: #6b7488;
+}
+
+/* ---------- Slider controls ---------- */
+.t-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+}
+
+.t-arrow {
+  width: 48px;
+  height: 48px;
+  font-size: 16px;
+  color: var(--t-navy);
+  background: white;
+  border: 1.5px solid #d6dae4;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.t-arrow:hover {
+  color: white;
+  background: var(--t-orange);
+  border-color: var(--t-orange);
+}
+
+.t-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.t-dot {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  background: #cfd3de;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: width 0.3s, background 0.3s;
+}
+
+.t-dot.active {
+  width: 30px;
+  background: var(--t-orange);
+}
+
+/* ---------- Google block ---------- */
+.t-google {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding: 36px 40px;
+  color: white;
+  background: linear-gradient(160deg, var(--t-navy) 0%, #070d20 100%);
+  border-radius: 16px;
+  box-shadow: 0 16px 36px rgba(11, 21, 48, 0.22);
+}
+
+.t-google-icon {
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  color: var(--t-orange);
+  background: rgba(255, 106, 0, 0.14);
+  border-radius: 50%;
+}
+
+.t-google-text {
+  flex: 1;
+}
+
+.t-google h3 {
+  margin-bottom: 6px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.t-google p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #b8c0d4;
+}
+
+.t-google-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.t-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  font-size: 15px;
+  font-weight: 700;
+  white-space: nowrap;
+  border: 2px solid var(--t-orange);
+  border-radius: 50px;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.t-btn-fill {
+  color: white;
+  background: var(--t-orange);
+}
+
+.t-btn-fill:hover {
+  background: var(--t-orange-dark);
+  border-color: var(--t-orange-dark);
+  transform: translateY(-3px);
+}
+
+.t-btn-line {
+  color: white;
+  background: transparent;
+}
+
+.t-btn-line:hover {
+  background: rgba(255, 106, 0, 0.18);
+  transform: translateY(-3px);
+}
+
+/* ---------- Tablets ---------- */
+@media (max-width: 992px) {
+  .t-card {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+
+  .t-google {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  #testimonial {
+    padding: 70px 0;
+  }
+
+  .t-card {
+    flex-basis: 100%;
+  }
+
+  .t-label {
+    font-size: 13px;
+    letter-spacing: 3px;
+  }
+
+  .t-google {
+    padding: 30px 22px;
+  }
+
+  .t-google-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .t-btn {
+    justify-content: center;
+  }
+}

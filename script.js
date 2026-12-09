@@ -8,6 +8,8 @@ import { initContact } from "./components/contact/contact.js";
 import { initFooter } from "./components/footer/footer.js";
 import { initFAQ } from "./components/faq/faq.js";
 import { initIndustries } from "./components/industries/industries.js";
+import { initTestimonial } from "./components/testimonial/testimonial.js";            // top, with the other imports
+
 
 
 (loadComponent("contact", "components/contact/contact.html"), // inside Promise.all([...])
@@ -41,6 +43,10 @@ async function init() {
     loadComponent("footer", "components/footer/footer.html"),
     loadComponent("faq", "components/faq/faq.html"),
     loadComponent("industries", "components/industries/industries.html"),
+        loadComponent("testimonial", "components/testimonial/testimonial.html"),           // inside Promise.all([...])
+
+                                                                     // after initHow();
+
   ]);
 
   initHeader();
@@ -53,6 +59,7 @@ async function init() {
   initContact();
   initFooter();
   initFAQ();
+  initTestimonial();
 }
 
 init();

@@ -15,14 +15,14 @@
   color: white;
 }
 
-.logo i {
-  font-size: 38px;
-  color: #ff7a00;
-  transition: transform 0.6s;
+.logo-img {
+  width: auto;
+  height: 52px;
+  transition: transform 0.4s;
 }
 
-.logo:hover i {
-  transform: rotate(180deg);
+.logo:hover .logo-img {
+  transform: scale(1.08);
 }
 
 .logo-text {
@@ -138,7 +138,7 @@
 }
 
 @media (max-width: 480px) {
-  .logo i { font-size: 32px; }
+  .logo-img { height: 42px; }
   .logo-text { font-size: 18px; }
   .logo-text small { font-size: 8px; }
 }

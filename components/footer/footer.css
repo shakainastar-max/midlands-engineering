@@ -145,14 +145,14 @@
   color: white;
 }
 
-.footer-logo i {
-  font-size: 40px;
-  color: var(--f-orange);
-  transition: transform 0.6s;
+.footer-logo-img {
+  width: auto;
+  height: 56px;
+  transition: transform 0.4s;
 }
 
-.footer-logo:hover i {
-  transform: rotate(180deg);
+.footer-logo:hover .footer-logo-img {
+  transform: scale(1.08);
 }
 
 .footer-logo span {
